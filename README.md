@@ -4,8 +4,9 @@
 
 _syncBKUP_, a Bash script to that synchronises data directories and files to a backup repository. Only the most recent backup is stored in the repository. All file and directory changes and deletions since the last backup are kept in individual version directories. There are no limits on how long or how much historical data is kept, its user managed.  This script is based on the capabilities of ***rsync***.
 _________________________________________________________________________________________________________________________
-#### [duplicateFF](https://github.com/Jim-JMCD/duplicateFF) - _Duplicate File Finder_
+#### [duplicateFF](https://codeberg.org/Jim-JMCD/duplicateFF) - _Duplicate File Finder_
 Duplicate file finder, a Linux bash script that produces reports on duplicate & unique files using sha256 checksum. Input can be one or more directories with optional filters of maximum files size and parts of file names. Output is multiple CSV (spreadsheet) reports that can be used to move or delete duplicates in Linux, Windows-WSL, MSYS2, Gitbash
+Moved to CodeBerg
 _________________________________________________________________________________________________________________________
 #### [testFilesCreate](https://github.com/Jim-JMCD/testFilesCreate) 
 ##### Create bulk data for testing and benchmarking data storage, backups, data compression and deduplication  
